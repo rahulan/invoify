@@ -51,7 +51,7 @@
 			},
 			"paymentInfo": {
 				"heading": "Informació de pagament",
-				"bankName": "Nom del banc",
+				"sortCode": "Codi de Classificació",
 				"accountName": "Nom del compte",
 				"accountNumber": "Número del compte"
 			},

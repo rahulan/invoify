@@ -51,7 +51,7 @@
             },
             "paymentInfo": {
                 "heading": "支払い情報",
-                "bankName": "銀行名",
+                "sortCode": "金融機関コード",
                 "accountName": "口座名義",
                 "accountNumber": "口座番号"
             },

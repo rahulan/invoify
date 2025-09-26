@@ -51,7 +51,7 @@
             },
             "paymentInfo": {
                 "heading": "Informacje o płatności",
-                "bankName": "Nazwa banku",
+                "sortCode": "Kod Rozliczeniowy",
                 "accountName": "Nazwa konta",
                 "accountNumber": "Numer konta"
             },

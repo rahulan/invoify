@@ -51,7 +51,7 @@
             },
             "paymentInfo": {
                 "heading": "Informazioni sul pagamento",
-                "bankName": "Nome della banca",
+                "sortCode": "Codice di Avviamento",
                 "accountName": "Intestatario del conto",
                 "accountNumber": "Numero Conto"
             },

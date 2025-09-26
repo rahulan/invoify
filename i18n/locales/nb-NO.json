@@ -51,7 +51,7 @@
             },
             "paymentInfo": {
                 "heading": "Betalingsinformasjon",
-                "bankName": "Banknavn",
+                "sortCode": "Clearingnummer",
                 "accountName": "Kontonavn",
                 "accountNumber": "Kontonummer"
             },

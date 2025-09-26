@@ -51,7 +51,7 @@
             },
             "paymentInfo": {
                 "heading": "Zahlungsinformationen",
-                "bankName": "Bank",
+                "sortCode": "Bankleitzahl",
                 "accountName": "Kontoinhaber",
                 "accountNumber": "Kontonummer"
             },

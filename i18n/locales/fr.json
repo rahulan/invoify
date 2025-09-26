@@ -51,7 +51,7 @@
             },
             "paymentInfo": {
                 "heading": "Informations de paiement",
-                "bankName": "Nom de la banque",
+                "sortCode": "Code Guichet",
                 "accountName": "Nom du compte",
                 "accountNumber": "Numéro de compte"
             },

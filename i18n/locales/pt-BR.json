@@ -58,7 +58,7 @@
             },
             "paymentInfo": {
                 "heading": "Informações de Pagamento",
-                "bankName": "Nome do Banco",
+                "sortCode": "Código de Agência",
                 "accountName": "Nome da Conta",
                 "accountNumber": "Número da Conta"
             },

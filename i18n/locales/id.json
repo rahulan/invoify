@@ -51,7 +51,7 @@
       },
       "paymentInfo": {
         "heading": "Informasi Pembayaran",
-        "bankName": "Nama Bank",
+        "sortCode": "Kode Cabang",
         "accountName": "Nama Rekening",
         "accountNumber": "Nomor Rekening"
       },

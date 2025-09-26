@@ -51,7 +51,7 @@
             },
             "paymentInfo": {
                 "heading": "Informacije o plaćanju",
-                "bankName": "Ime Banke",
+                "sortCode": "Broj Filijale",
                 "accountName": "Naziv naloga",
                 "accountNumber": "Broj računa"
             },

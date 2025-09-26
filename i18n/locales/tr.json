@@ -51,7 +51,7 @@
       },
       "paymentInfo": {
         "heading": "Ödeme Bilgileri",
-        "bankName": "Banka Adı",
+        "sortCode": "Şube Kodu",
         "accountName": "Hesap Adı",
         "accountNumber": "Hesap Numarası"
       },

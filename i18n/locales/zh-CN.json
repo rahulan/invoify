@@ -51,7 +51,7 @@
             },
             "paymentInfo": {
                 "heading": "支付信息",
-                "bankName": "银行名称",
+                "sortCode": "银行代码",
                 "accountName": "账户名",
                 "accountNumber": "账号"
             },

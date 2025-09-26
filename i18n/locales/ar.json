@@ -51,7 +51,7 @@
       },
       "paymentInfo": {
         "heading": "معلومات الدفع",
-        "bankName": "اسم البنك",
+        "sortCode": "رمز الفرز",
         "accountName": "اسم الحساب",
         "accountNumber": "رقم الحساب"
       },
